@@ -1,6 +1,6 @@
 # Docs
 
-We use [[MkDocs](https://www.mkdocs.org/)](https://michaelcurrin.github.io/mkdocs-quickstart/), which is make-based (hooray!)
+We use [MkDocs](https://www.mkdocs.org/), which is make-based (hooray!) I recommend at least the [quick start](https://michaelcurrin.github.io/mkdocs-quickstart/).
 
 ```sh
 pip install -U mkdocs mkdocs-material
