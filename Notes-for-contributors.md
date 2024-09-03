@@ -9,7 +9,7 @@ pip install -U mkdocs mkdocs-material
 mkdocs serve
 ```
 
-Once you've made any updates to the docs, you can deploy them as simply as:
+Once you've made any updates to the docs, you can [deploy them via GitHub](https://www.mkdocs.org/user-guide/deploying-your-docs/) as simply as:
 
 ```sh
 mkdocs gh-deploy
@@ -27,7 +27,7 @@ pip install build ruff pytest pytest-mock pytest-asyncio pytest-cov respx pgvect
 
 # Code formatting etc.
 
-Note: in order to pass CI, you'll also need to be lint clean. From the project dir you can just do:
+Note: ~~in order to pass CI~~, you'll also need to be lint clean. From the project dir you can just do:
 
 ```sh
 ruff check .
