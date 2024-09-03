@@ -2,10 +2,20 @@
 
 We use [MkDocs](https://www.mkdocs.org/), which is make-based (hooray!) I recommend at least the [quick start](https://michaelcurrin.github.io/mkdocs-quickstart/).
 
+First of all review the docs right from your dev machine:
+
 ```sh
 pip install -U mkdocs mkdocs-material
 mkdocs serve
 ```
+
+Once you've made any updates to the docs, you can deploy them as simply as:
+
+```sh
+mkdocs gh-deploy
+```
+
+The docs will get propagated to: https://OoriData.github.io/Toolio/
 
 # Dev set up
 
