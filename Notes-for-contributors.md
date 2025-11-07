@@ -19,10 +19,10 @@ The docs will get propagated to: https://OoriData.github.io/Toolio/
 
 # Dev set up
 
-For running the tests, working on contributions, etc, you need a virtualenv setup with the dev environment dependencies ([pytest](https://docs.pytest.org/), [pytest-cov](https://pytest-cov.readthedocs.io/), [pytest-mock](https://pytest-mock.readthedocs.io/), etc.)):
+For running the tests, working on contributions, etc, you need a virtualenv setup with the dev environment dependencies ([pytest](https://docs.pytest.org/), [pytest-cov](https://pytest-cov.readthedocs.io/), [pytest-mock](https://pytest-mock.readthedocs.io/), etc.—see pyproject.toml)):
 
 ```sh
-pip install build hatch ruff pytest pytest-mock pytest-asyncio pytest-cov respx pgvector asyncpg pytest-asyncio
+pip install -U ".[dev]"
 ```
 
 # Code formatting etc.
